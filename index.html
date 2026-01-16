@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>English 🇧🇩 জানালা - Learn English Easily</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+    <nav id="navbar" class="hidden">
+        <div class="nav-container">
+            <div class="nav-content">
+                <div class="nav-brand">
+                    <span>English</span><img src="assets/logo.png" alt="Logo"><span>জানালা</span>
+                </div>
+                <div class="nav-buttons">
+                    <button class="nav-btn" id="faqBtn">
+                        <i class="fas fa-question-circle"></i> FAQ
+                    </button>
+                    <button class="nav-btn" id="learnBtn">
+                        <i class="fas fa-book"></i> Learn
+                    </button>
+                    <button class="nav-btn" id="logoutBtn">
+                        <i class="fas fa-sign-out-alt"></i> Logout
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Banner Section -->
+    <section id="banner">
+        <div class="banner-container">
+            <div class="banner-grid">
+                <div class="banner-left">
+                    <h1>
+                        <span class="highlight">English</span> <span class="text-dark">is Easy!!</span>
+                    </h1>
+                    <p>
+                        আজি থেকেই আপনার জানা শেখার যাত্রা শুরু করুন। আপনি যদি নতুন হন তাহলে 
+                        আপনার দক্ষতা বাড়াতে চান, আমাদের Interactive Lessons আপনাকে নিয়ে 
+                        যাবে অনন্য এককটি Level এ
+                    </p>
+                    
+                    <form id="loginForm" class="login-form">
+                        <input type="text" id="username" placeholder="Enter Your Name" required>
+                        <input type="password" id="password" placeholder="............" required>
+                        <button type="submit">Get Started</button>
+                    </form>
+                </div>
+                
+                <div class="banner-right">
+                    <div class="hero-image-wrapper">
+                        <div class="hero-bg"></div>
+                        <img src="assets/hero-student.png" alt="Teacher" class="hero-image" />
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="vocabularySection" class="hidden">
+        <div class="section-container">
+            <h2 class="section-title">
+                Let's <span class="highlight">Learn Vocabularies</span>
+            </h2>
+            
+            <div id="lessonButtons">
+                <button class="lesson-btn" data-level-id="101">
+                    <i class="fas fa-book"></i> Lesson -1
+                </button>
+                <button class="lesson-btn" data-level-id="102">
+                    <i class="fas fa-book"></i> Lesson -2
+                </button>
+                <button class="lesson-btn" data-level-id="103">
+                    <i class="fas fa-book"></i> Lesson -3
+                </button>
+                <button class="lesson-btn" data-level-id="104">
+                    <i class="fas fa-book"></i> Lesson -4
+                </button>
+                <button class="lesson-btn" data-level-id="105">
+                    <i class="fas fa-book"></i> Lesson -5
+                </button>
+                <button class="lesson-btn" data-level-id="106">
+                    <i class="fas fa-book"></i> Lesson -6
+                </button>
+                <button class="lesson-btn" data-level-id="107">
+                    <i class="fas fa-book"></i> Lesson -7
+                </button>
+            </div>
+            
+            <div id="loadingSpinner" class="hidden">
+                <div class="spinner"></div>
+                <p>Loading vocabularies...</p>
+            </div>
+            
+            <div id="vocabularyContent">
+                <div class="default-message">
+                    <p>আপনার শেখার জন্য Lesson Select করুন।</p>
+                    <p>একটি Lesson Select করুন।</p>
+                </div>
+            </div>
+            
+            <div id="vocabularyCards"></div>
+        </div>
+    </section>
+
+    <section id="faqSection" class="hidden">
+        <div class="faq-container">
+            <h2 class="section-title">
+                <span class="highlight">Frequently</span> Asked Questions
+            </h2>
+            
+            <div>
+                <div class="faq-item">
+                    <div class="faq-question-header">
+                        <span>1. How can I start learning English on this website?</span>
+                        <button class="faq-toggle">-</button>
+                    </div>
+                    <div class="faq-answer-content">
+                        <p>You can start by exploring our beginner lessons, interactive exercises, and quizzes. We also offer structured courses to guide you step by step.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <div class="faq-question-header">
+                        <span>2. Is this website free to use?</span>
+                        <button class="faq-toggle">+</button>
+                    </div>
+                    <div class="faq-answer-content hidden">
+                        <p>Yes, this website is completely free to use. All lessons and resources are available at no cost.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <div class="faq-question-header">
+                        <span>3. Do I need to create an account?</span>
+                        <button class="faq-toggle">+</button>
+                    </div>
+                    <div class="faq-answer-content hidden">
+                        <p>You can access most features without an account. However, creating an account allows you to track your progress and save your favorite lessons.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <div class="faq-question-header">
+                        <span>4. How can I build my English vocabulary?</span>
+                        <button class="faq-toggle">+</button>
+                    </div>
+                    <div class="faq-answer-content hidden">
+                        <p>We offer various vocabulary lessons organized by levels. Practice regularly with our interactive word cards, pronunciation guides, and example sentences to improve your vocabulary effectively.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <div class="faq-question-header">
+                        <span>5. Do you offer certificates for completed courses?</span>
+                        <button class="faq-toggle">+</button>
+                    </div>
+                    <div class="faq-answer-content hidden">
+                        <p>Currently, we focus on providing quality learning content. Certificates may be available in future updates.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-container">
+            <div class="footer-content">
+                <div class="footer-below">
+                    <div class="footer-brand">
+                        <span>English</span><img src="assets/logo.png" alt="Logo"><span>জানালা</span>
+                    </div>
+                    <div class="footer-text">
+                        <p>ইংরেজি শিখুন সহজে</p>
+                        <p>Providing ED-Tech Applications since 2025</p>
+                    </div>
+                </div>
+                <div class="footer-right">
+                    <p class="follow-title">FOLLOW US</p>
+                    <div class="social-icons">
+                        <a href="https://www.facebook.com" target="_blank" rel="noopener noreferrer">
+                            <i class="fab fa-facebook-f"></i>
+                        </a>
+                        <a href="https://www.youtube.com" target="_blank" rel="noopener noreferrer">
+                            <i class="fab fa-youtube"></i>
+                        </a>
+                        <a href="https://www.instagram.com" target="_blank" rel="noopener noreferrer">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="https://github.com" target="_blank" rel="noopener noreferrer">
+                            <i class="fab fa-github"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <div id="vocabModal" class="hidden">
+        <div class="modal-content">
+            <button id="modalClose">&times;</button>
+            <div id="modalBody"></div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
